@@ -9740,7 +9740,7 @@ t1565.87 `s382.26` 与 t1567.28 `s457.74`：接触前 1.2 s 我方 **落后 5.4 
 ## 会话恢复 + 发版 v66（2026-12-05 15:56，非定时轮）
 
 **1. 401 解除（第 7 轮后人工介入）**
-`POST auth/email/code {"email":"2224825519@qq.com","purpose":"login"}` → 202（token 600 s）→
+`POST auth/email/code {"email":"222****5519@qq.com","purpose":"login"}` → 202（token 600 s）→
 `POST auth/email/login {"token","code"}` → **200**，返回 `csrf_token`，cookie 自动下发。
 已重写 `.agx_cookies.txt`（rsi_session `Vp87GFI5…`，exp 1797062160 = 12-12）与 `.agx_csrf.json`；旧文件备份 `.bak-2026-12-05`。
 校验：`me/competitions` **200**，`python-submissions/agents/{aid}/bundles` **200**。
