@@ -145,3 +145,19 @@ cp code/agent.py code/design.json .
 ```
 若第 4 步数字对不上，先确认 `simulator/` 完整（19 个文件）与 `.npz/.json` 地图没被裁掉。
 
+## 11. 2026-12-14 同步：外部候选 + 新版官方工具包 + 地图
+
+| 新增 | 内容 |
+|---|---|
+| `submissions/2026-12-14_external-v123/` | 外部候选提交（`agent.py` v123 血统 + `design.json` + `weights/` + 原始 zip），详见其 `NOTES.md`；**未评估、未上线** |
+| `kit_202612/` | 官方「本地优化工具包」2026-12 版，19 个文件：`agent/`（示例策略）、`calibrate/`（`fit.py` / `fit_wet.py` + 湿滑样本）、`data/`（三赛道 json+npz、`grade-comparison.svg`）、`sim/optimize.py`、`tools/pack.py` / `read_map.py`、README / SKILL |
+| `maps/README.md` | 地图索引与 sha256（二进制在 `kit_202612/data/`，候选里的 `weights/` 与之逐字节相同） |
+
+**未收录**：`kit_202612/calibrate/training.jsonl`（75 MB，个人席位训练日志，不适合公开仓库；
+需要的人用自己已结束对局的导出日志跑 `calibrate/fit.py`）。
+
+**重要**：本仓库是 **public**。`submissions/` 与 `kit_202612/` 里的代码对手可见；
+候选在验证通过前不要当作"我们的策略"发布，验证结论只写进 `OBJECTIVE_LEDGER.md`。
+
+顺带一条工程提醒：本机 `git push` 走本地代理（`127.0.0.1:6670`）会 `schannel/openssl` 双双失败，
+大文件同步改用 **GitHub Contents / Git Data API**（urllib 走同一代理正常）。
