@@ -149,7 +149,7 @@ cp code/agent.py code/design.json .
 
 | 新增 | 内容 |
 |---|---|
-| `submissions/2026-12-14_external-v123/` | 外部候选提交（`agent.py` v123 血统 + `design.json` + `weights/` + 原始 zip），详见其 `NOTES.md`；**未评估、未上线** |
+| `submissions/2026-12-14_external-submission-5/` | 外部候选提交（`agent.py` v123 血统 + `design.json` + `weights/` + 原始 zip），详见其 `NOTES.md`；**未评估、未上线** |
 | `kit_202612/` | 官方「本地优化工具包」2026-12 版，19 个文件：`agent/`（示例策略）、`calibrate/`（`fit.py` / `fit_wet.py` + 湿滑样本）、`data/`（三赛道 json+npz、`grade-comparison.svg`）、`sim/optimize.py`、`tools/pack.py` / `read_map.py`、README / SKILL |
 | `maps/README.md` | 地图索引与 sha256（二进制在 `kit_202612/data/`，候选里的 `weights/` 与之逐字节相同） |
 
